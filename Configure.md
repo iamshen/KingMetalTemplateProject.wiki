@@ -30,10 +30,7 @@
 
 ## **远程配置部分说明**
 
-配置分为:
- - **公用配置**
- - **Host配置**
- - **Api配置** 
+> 配置分为 **公用配置**  **Host配置**  **Api配置** 
 
 具体说明如下
 
@@ -55,7 +52,7 @@
  
 `{ApplicationName}` 是程序名称的占位符，运行运行时会替换为真实的程序名称。
 
-## Api 的 `appsettings.json` 配置如下
+## Api `appsettings.json` 配置如下
 
 ```json
 {
@@ -70,7 +67,7 @@
 }
 ```
 
-## Host 的 `appsettings.json` 配置如下
+## Host `appsettings.json` 配置如下
 
 ```json
 {
